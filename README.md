@@ -1,16 +1,43 @@
-## Hi there 👋
+ Hi 👋 I'm Bharathi Priya
 
-<!--
-**BharathiPriya-1/BharathiPriya-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 BE Computer Science Engineering Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Aspiring Data Analyst|Passionate about solving business problems using data.
+
+## Skills
+
+- Python
+- SQL
+- Excel
+- Power BI
+- Tableau
+
+## Projects
+
+### Customer Churn Analysis
+- Customer behavior analysis
+- Dashboard creation
+- Business insights
+
+### Bitcoin Price Analytics
+- Data analysis using Python
+- SQL queries
+- Power BI dashboard
+
+### AI Powered Wildlife Detection and Deterrence System
+- AI-based project
+- Image processing
+- Wildlife monitoring
+
+## Certifications
+
+- Data Analytics Certification
+- SWAYAM C Programming
+
+Contact: 8610359004
+Email  : rbharathipriya2004@gmail.com
+
+
+
